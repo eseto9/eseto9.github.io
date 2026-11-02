@@ -121,6 +121,21 @@ window.ICONS = {
 
   // Chart: a prediction line over faint bars with a pulsing "today" dot;
   // on hover the bars rise and the line redraws itself.
+  // A stained-glass window: panes glow one after another; on hover the whole
+  // window lights up and a crack flickers across the bottom pane.
+  window: `
+<svg viewBox="0 0 64 64" class="ic ic-window" aria-hidden="true">
+  <path d="M14 56 V26 A18 18 0 0 1 50 26 V56 Z" fill="currentColor" opacity=".9"/>
+  <g class="sg-panes">
+    <path class="sg-p sg1" d="M17 56 V40 H31 V56 Z" fill="var(--accent)"/>
+    <path class="sg-p sg2" d="M33 56 V40 H47 V56 Z" fill="var(--accent)" opacity=".7"/>
+    <path class="sg-p sg3" d="M17 38 V27 A15 15 0 0 1 31 14.5 V38 Z" fill="var(--accent)" opacity=".55"/>
+    <path class="sg-p sg4" d="M33 38 V14.5 A15 15 0 0 1 47 27 V38 Z" fill="var(--accent)" opacity=".85"/>
+  </g>
+  <path d="M32 14 V56 M17 39 H47" fill="none" stroke="currentColor" stroke-width="2.2"/>
+  <path class="sg-crack" d="M20 46 l4 3 l-2 3 l5 2" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0"/>
+</svg>`,
+
   chart: `
 <svg viewBox="0 0 64 64" class="ic ic-chart" aria-hidden="true">
   <g class="ch-bars" fill="currentColor" opacity=".16">

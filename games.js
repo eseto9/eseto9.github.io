@@ -23,7 +23,7 @@ window.SITE = {
 //   url      → where the card sends people (leave "" to show "coming soon")
 //   tags     → little labels (filter buttons appear once you have 10+ projects)
 //   color    → accent color (icon tile, hover tint, Open button)
-//   icon     → an animated icon from icons.js: puzzle, boat, firefly, marble, hoop, chart, controller, projects
+//   icon     → an animated icon from icons.js: puzzle, boat, firefly, marble, hoop, chart, controller, window, projects
 //   image    → OR a picture instead of an icon, e.g. "img/mygame.png"
 window.GAMES = [
   {
@@ -49,6 +49,14 @@ window.GAMES = [
     tags: ["fantasy", "basketball"],
     color: "#f0913a",
     icon: "hoop",
+  },
+  {
+    title: "Kiln",
+    blurb: "A stained-glass roguelike. Cut panes to the window's rule, keep the kiln from overheating, and survive forty windows.",
+    url: "https://eseto9.github.io/Kiln/",
+    tags: ["puzzle", "roguelite"],
+    color: "#e0893a",
+    icon: "window",
   },
   {
     title: "LUMEN",

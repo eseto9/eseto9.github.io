@@ -251,6 +251,15 @@ a, button, .card { cursor: pointer; }
 @keyframes btWave { to { transform: translateX(32px); } }
 @keyframes btSpray { 0% { opacity: 0; transform: translate(0, 0) scale(.5); } 25% { opacity: 1; } 100% { opacity: 0; transform: translate(-9px, -10px) scale(1.2); } }
 
+/* window: panes glow in turn like glass setting; on hover everything lights and a crack flickers */
+.sg-p { animation: sgGlow 3.2s ease-in-out infinite; }
+.sg2 { animation-delay: .8s; } .sg3 { animation-delay: 1.6s; } .sg4 { animation-delay: 2.4s; }
+.card:hover .sg-p { animation: sgLit .9s ease-in-out infinite alternate; }
+.card:hover .sg-crack { animation: sgCrack 1.4s steps(2) infinite; }
+@keyframes sgGlow { 0%, 100% { filter: brightness(.85); } 25% { filter: brightness(1.45); } }
+@keyframes sgLit { to { filter: brightness(1.5); } }
+@keyframes sgCrack { 50% { opacity: .9; } }
+
 /* firefly: glow pulses, wings flutter, lights orbit; brighter on hover */
 .ff-glow { animation: ffPulse 2.6s ease-in-out infinite; transition: r .4s; }
 .ff-tail { animation: ffTail 2.6s ease-in-out infinite; }

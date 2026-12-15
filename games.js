@@ -27,11 +27,11 @@ window.SITE = {
 //   image    → OR a picture instead of an icon, e.g. "img/mygame.png"
 window.GAMES = [
   {
-    title: "Date Nights in the DMV",
-    blurb: "A month-by-month calendar of date ideas around DC, Maryland and Virginia, with dates, prices and a saved list.",
-    url: "https://eseto9.github.io/DMVActivities/",
-    tags: ["dates", "calendar"],
-    color: "#d9497a",
+    title: "I’m Free Today",
+    blurb: "Everything going on around DC, Maryland and Virginia tonight and this week, plus new restaurants and any-day ideas.",
+    url: "https://imfreetoday.com/",
+    tags: ["events", "restaurants"],
+    color: "#FF5A4E",
     icon: "projects",
   },
   {
